@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fayelda-Skincare Boutique</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Barre de navigation  -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <i class="fas fa-spa me-2"></i>Fayelda-Skincare
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#apropos">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#avis">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Image HERO -->
+    <header class="hero d-flex align-items-center text-white text-center my-5 hero-image">
+      <div class="container">
+        <h1 class="display-4">
+          Fayelda-Skincare
+        </h1>
+        <p class="lead">
+          Votre peau, notre bien le plus précieux
+        </p>
+        <a href="#produit" class="btn btn-outline-light">
+          Nos Produits
+        </a>
+      </div>
+    </header>
+
+    <!-- Présentation -->
+    <section class="container text-center py-5">
+      <h2>Nos produits</h2>
+      <p class="lead">Prenez soin de votre peau et confiez-nous vos problèmes de peaux</p>
+    </section>
+
+    <!-- Nos produits -->
+    <section class="container" id="produit">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image9.jpg" class="product-img img-fluid" alt="sérum">
+            <p class="card-text">
+              Illumine et exfolie la peau
+            </p>
+            <button onclick="Acheter('sérum éclat')">
+              Acheter maintenant
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image7.jpg" class="product-img img-fluid" alt="créme">
+            <p class="card-text">
+              Raffermit vos pores dilatés, apporte une douceur à votre peau avec sa formule riche en niacinamide
+            </p>
+            <button onclick="Acheter('crème exfoliante et hydratante')">
+              Achetez maintenant
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image6.jpg" class="product-img img-fluid" alt="masque">
+            <p class="card-text">
+              Extrait toutes les imperfections de votre peau, riche en argile clair
+            </p>
+            <button onclick="Acheter('masque à l argile clair')">
+              Acheter maintenant
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image4.jpg" class="product-img img-fluid" alt="nettoyant">
+            <p class="card-text">
+              Nettoie en douceur, sans agresser la peau
+            </p>
+            <button onclick="acheter('Nettoyant doux')">
+              Achetez maintenant
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image11.jpg" class="product-img img-fluid" alt="nettoyant">
+            <p class="card-text">
+              Nettoie en douceur, sans agresser la peau
+            </p>
+            <button onclick="acheter('Nettoyant doux')">
+              Achetez maintenant
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="product-card">
+            <img src="image10.jpg" class="product-img img-fluid" alt="exfoliant">
+            <p class="card-text">
+              Nettoie en douceur, sans agresser la peau
+            </p>
+            <button onclick="acheter('Nettoyant doux')">
+              Achetez maintenant
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section À propos de nous -->
+    <header class="hero d-flex align-items-center text-white text-center my-5 concerning" id="apropos">
+      <div class="container">
+        <h1 class="display-4">
+          À propos de nous
+        </h1>
+        <p class="lead">
+          Adapté à tous types de peaux, testé et approuvé par nos laboratoires de dermatologie
+        </p>
+      </div>
+    </header>
+
+    <!-- Avis améliorés -->
+    <section class="avis-section" id="avis">
+      <div class="container">
+        <h2 class="text-center mb-5">Ce que disent nos clients</h2>
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <div class="avis-card">
+              <div class="client-info">
+                <div class="client-avatar">AD</div>
+                <div>
+                  <div class="client-name">Adja Diallo</div>
+                  <div class="etoiles">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="commentaire">
+                "Excellente, n'agresse pas la peau et protège aussi l'épiderme. Je recommande vivement !"
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4">
+            <div class="avis-card">
+              <div class="client-info">
+                <div class="client-avatar">YD</div>
+                <div>
+                  <div class="client-name">Yesni Douce</div>
+                  <div class="etoiles">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="commentaire">
+                "Une barrière efficace contre les rayons UV. Ma peau est protégée tout en étant hydratée."
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4">
+            <div class="avis-card">
+              <div class="client-info">
+                <div class="client-avatar">MS</div>
+                <div>
+                  <div class="client-name">Marie Sané</div>
+                  <div class="etoiles">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="commentaire">
+                "Le sérum éclat a transformé ma peau en seulement deux semaines d'utilisation. Incroyable !"
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4">
+            <div class="avis-card">
+              <div class="client-info">
+                <div class="client-avatar">PD</div>
+                <div>
+                  <div class="client-name">Pierre Diop</div>
+                  <div class="etoiles">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="commentaire">
+                "La crème hydrate bien mais le parfum est un peu fort à mon goût. Sinon produit efficace."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="text-center mb-5">Contactez-nous</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="contact-form">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Nom complet</label>
+                  <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Adresse email</label>
+                  <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                  <label for="subject" class="form-label">Sujet</label>
+                  <input type="text" class="form-control" id="subject" required>
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Envoyer le message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Fayelda - Tous droits réservés</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"></script>
+
+
+    <script>
+      // Fonctions d'achat
+      function Acheter(nomProduit) {
+        alert('Vous avez ajouté "' + nomProduit + '" à votre panier !');
+      }
+
+      function acheter(nomProduit) {
+        alert('Vous avez ajouté "' + nomProduit + '" à votre panier !');
+      }
+      
+      // Gestion du formulaire de contact
+      document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Merci pour votre message ! Nous vous répondrons dans les plus brefs délais.');
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
